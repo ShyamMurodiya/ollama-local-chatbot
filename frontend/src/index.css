@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+
+  --bg-primary: #121212;
+  --bg-secondary: #171717;
+  --bg-tertiary: #212121;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.2);
+
+  --text-primary: #ececec;
+  --text-secondary: #aaaaaa;
+  
+  --brand-primary: #aa3bff;
+  --brand-primary-hover: #9c28fb;
+  
+  --user-bubble-bg: #2f2f2f;
+  --ai-bubble-bg: transparent;
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -1px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styling for a premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-tertiary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #333;
+}
+
+/* Base markdown rendering styles */
+.markdown-body p {
+  margin-bottom: 0.75em;
+  line-height: 1.7;
+}
+
+/* Custom markdown renderer styles */
+.markdown-body .md-h1 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 1rem 0 0.5rem;
+  line-height: 1.3;
+}
+.markdown-body .md-h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0.85rem 0 0.4rem;
+  line-height: 1.3;
+}
+.markdown-body .md-h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0.75rem 0 0.35rem;
+  line-height: 1.3;
+}
+
+.markdown-body .md-spacer {
+  height: 0.4em;
+}
+
+.markdown-body .code-block {
+  position: relative;
+  background-color: #1a1a2e;
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-block: 0.75rem;
+  overflow-x: auto;
+}
+.markdown-body .code-block code {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  background-color: transparent;
+  padding: 0;
+  color: #e2e8f0;
+  white-space: pre;
+  display: block;
+}
+.markdown-body .code-lang {
+  display: block;
+  font-size: 0.7rem;
+  font-family: var(--font-mono);
+  color: var(--brand-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+  opacity: 0.8;
+}
+
+.markdown-body code {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  background-color: rgba(170, 59, 255, 0.12);
+  color: #d4a8ff;
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.25rem;
+  border: 1px solid rgba(170, 59, 255, 0.2);
+}
+
+.markdown-body ul,
+.markdown-body ol {
+  padding-left: 1.5rem;
+  margin-bottom: 0.75em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.markdown-body ul li {
+  list-style-type: disc;
+}
+.markdown-body ol li {
+  list-style-type: decimal;
+}
+.markdown-body hr {
+  border: none;
+  border-top: 1px solid var(--border-subtle);
+  margin: 1rem 0;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
